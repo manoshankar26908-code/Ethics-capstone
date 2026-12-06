@@ -1,0 +1,6 @@
+{
+  "name": "Engineering Ethics in Acid Mine Drainage Management",
+  "description": "An interactive environmental engineering learning platform exploring sulfate and heavy-metal removal from acid mine drainage, real-world case studies, treatment technologies, Indian legal frameworks, and engineering ethics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
